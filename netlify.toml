@@ -1,0 +1,14 @@
+[build]
+  publish = "."
+  command = "echo 'Deploy pronto!'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production]
+  command = "echo 'Produção'"
+
+[context.deploy-preview]
+  command = "echo 'Preview'"
